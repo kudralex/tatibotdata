@@ -1,0 +1,18 @@
+[
+  {
+    "id": "food",
+    "name": "Продукты питания",
+    "subcategories": [
+      { "id": "bread", "name": "Хлеб" },
+      { "id": "milk", "name": "Молочные продукты" }
+    ]
+  },
+  {
+    "id": "clothes",
+    "name": "Одежда",
+    "subcategories": [
+      { "id": "men", "name": "Мужская" },
+      { "id": "women", "name": "Женская" }
+    ]
+  }
+]
