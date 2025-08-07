@@ -1,0 +1,23 @@
+[
+  {
+    "id": "p001",
+    "name": "Батон нарезной",
+    "subcategoryId": "bread",
+    "price": 30,
+    "unit": "шт"
+  },
+  {
+    "id": "p002",
+    "name": "Молоко 3.2%",
+    "subcategoryId": "milk",
+    "price": 65,
+    "unit": "литр"
+  },
+  {
+    "id": "p003",
+    "name": "Футболка мужская",
+    "subcategoryId": "men",
+    "price": 799,
+    "unit": "шт"
+  }
+]
