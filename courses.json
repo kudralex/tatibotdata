@@ -1,0 +1,16 @@
+[
+  {
+    "id": "course_java",
+    "title": "Java для начинающих",
+    "description": "Основы языка Java, синтаксис, ООП, практика.",
+    "price": 1499,
+    "subscriptionDays": 30
+  },
+  {
+    "id": "course_ai",
+    "title": "Введение в ИИ",
+    "description": "Основы искусственного интеллекта и машинного обучения.",
+    "price": 1999,
+    "subscriptionDays": 30
+  }
+]
